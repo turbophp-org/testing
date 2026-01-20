@@ -1,0 +1,37 @@
+{
+  "name": "turbophp-org/testing",
+  "description": "TurboPHP 框架测试库，提供统一测试接口、断言工具及集成测试支持，帮助开发者保证代码质量和稳定性。",
+  "license": "Apache-2.0",
+  "keywords": [
+    "php",
+    "turbophp",
+    "framework",
+    "testing",
+    "test",
+    "assert",
+    "unit-test"
+  ],
+  "homepage": "https://turbophp.org",
+  "support": {
+    "issues": "https://github.com/turbophp-org/testing/issues",
+    "source": "https://github.com/turbophp-org/testing",
+    "docs": "https://turbophp.org/docs",
+    "pull-request": "https://github.com/turbophp-org/testing/pulls"
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "TurboPHP\\Testing\\": "src/"
+    }
+  },
+  "config": {
+    "sort-packages": true
+  },
+  "extra": {
+    "branch-alias": {
+      "dev-main": "1.0-dev"
+    }
+  }
+}
